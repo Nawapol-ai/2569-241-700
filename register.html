@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียนสมาชิก</title>
+</head>
+    <h1>ลงทะเบียนสมาชิก</h1>
+<body>
+    <p>กรอกข้อมูลเพื่อสมัครสมาชิกซีเจ สบายการ์ด</p>
+    <form>
+        <p>
+            <label for="number">เลขบัตรประจำตัวประชาชน *</label><br>
+            <input type="password" id="number" name="number"></p>
+        <p>
+            <label for="phone">เบอร์โทรศัพท์ *</label><br>
+            <input type="password" id="phone" name="phone"></p>
+        <p>
+            <label for="fname">ชื่อ *</label><br>
+            <input type="text" id="name" name="fname"
+            placeholder="ชื่อ(ภาษาไทย)"></p>
+        <p>
+            <lebel for="lname">นามสกุล *</lebel><br>
+            <input type="text" id="lname" name="lname"
+            placeholder="นามสกุล(ภาษาไทย)"></p>
+        <p>
+            <lebel for="birthday">วัน/เดือน/ปี *</lebel><br>
+            <input type="date" id="birthday" name="birthday"></p>
+        <p>
+            <label for="sex">เพศ *</label><br>
+            <input type="text" id="sex" placeholder="กรุณาเลือก" list="sexs">
+            <datalist id="sexs">
+                <option value="ชาย">
+                <option value="หญิง">
+                <option value="ไม่ระบุ">
+            </datalist>
+        </p>
+        <p>
+            <input type="checkbox" id="accept" name="accept"
+            <label for="accept">ยอมรับเงื่อนไขและข้อกำหนดสำหรับสมาชิก</label>
+        </p>
+        <p>
+            <button type="submit">ยืนยันการสมัคร</button>
+        </p>
+    </form>
+</body>
+</html>
